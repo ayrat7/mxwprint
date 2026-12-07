@@ -8,11 +8,11 @@ android {
     namespace = "com.example.mxwprint"
     compileSdk = 34
     defaultConfig {
-        applicationId = "com.example.mxwprint"
+        applicationId = "com.example.mxwprint.v2"
         minSdk = 26
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "2.0"
     }
     buildFeatures { compose = true }
     compileOptions {
@@ -29,5 +29,7 @@ dependencies {
     implementation("androidx.compose.material3:material3")
     implementation("androidx.compose.foundation:foundation")
     implementation("androidx.compose.ui:ui")
+    implementation("androidx.graphics:graphics-shapes:1.0.1")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
+    implementation("cz.adaptech.tesseract4android:tesseract4android:4.7.0")
 }
